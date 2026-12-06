@@ -63,6 +63,10 @@ train_ds, val_ds, test_ds, class_to_idx = preparer_donnees("data/train")
 
 Le script a été exécuté sur les 28 709 images locales et les **6 tests passent**. Le [guide de la mission 02](docs/missions/02-preprocessing.md) détaille le découpage et les vérifications.
 
+## Notebook de rendu
+
+[`notebooks/Projet_LogReg.ipynb`](notebooks/Projet_LogReg.ipynb) enchaîne les sections 1 à 7 du sujet dans Google Colab en appelant les modules de chaque mission. Avant le rendu : *Exécution → Redémarrer et tout exécuter*, puis le renommer `Projet_LogReg_NomPrenom.ipynb`. Voir la [fiche de la mission 06](docs/missions/06-evaluation.md).
+
 ## Organisation
 
 Nous travaillons d'abord dans GitHub avec des fichiers Python. Le notebook Google Colab sera assemblé plus tard pour le rendu.
@@ -89,6 +93,7 @@ Le prétraitement PyTorch de la mission 02 est disponible. Les autres modules re
 ```text
 src/emotion_detection/   Modules Python, un par mission
 tests/                  Tests rapides sans données Kaggle
+notebooks/              Notebook Colab de rendu (sections 1 à 7)
 docs/missions/          Fiches de travail et critères de réussite
 docs/CONTRATS.md         Entrées/sorties communes
 docs/ORGANISATION.md     Répartition et suivi
