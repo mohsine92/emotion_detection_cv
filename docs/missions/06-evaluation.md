@@ -81,7 +81,7 @@ Donc `score_k = (w_k @ composantes) · (x − moyenne) + b_k`. Le vecteur `w_k @
 
 ### Dans Colab (rendu)
 
-Ouvrir `notebooks/Projet_LogReg.ipynb` dans Colab, puis **Exécution → Redémarrer et tout exécuter**. Le notebook clone le dépôt, demande `kaggle.json` (il n'est jamais enregistré dans le dépôt), télécharge FER2013 dans `./data`, puis enchaîne les sections 1 à 7. Un processeur suffit ; il faut compter une quinzaine de minutes.
+Ouvrir `notebooks/Projet_LogReg.ipynb` dans Colab, puis **Exécution → Redémarrer et tout exécuter**. Le notebook clone le dépôt, télécharge FER2013 dans `./data` avec `kagglehub` (dataset public : ni compte Kaggle ni `kaggle.json`), puis enchaîne les sections 1 à 7. Un processeur suffit ; il faut compter une quinzaine de minutes.
 
 Avant le rendu : renommer le fichier `Projet_LogReg_NomPrenom.ipynb` et partager le lien en lecture seule.
 
