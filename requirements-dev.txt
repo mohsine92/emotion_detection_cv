@@ -8,3 +8,6 @@ matplotlib==3.10.9
 Pillow>=9.5
 # Mission 04 : PCA et comparaison avec une régression logistique (scikit-learn >= 1.5).
 scikit-learn==1.6.1
+# Missions 05 et 06 : tableaux de résultats (training.py, evaluation.py).
+# SciPy (test de McNemar) est déjà installé avec scikit-learn.
+pandas==2.2.3
